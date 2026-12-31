@@ -1,0 +1,40 @@
+/*
+Theme Name: Suede Silhouette
+Theme URI: https://briangardner.com/designs/silhouette/
+Author: Brian Gardner
+Author URI: https://briangardner.com/
+Description: A composed, image-led design for interior designers and creative studios.
+Template: suede
+Version: 0.5
+Requires at least: 7.2
+Tested up to: 7.2
+Requires PHP: 7.4
+License: GPL-3.0-or-later
+License URI: https://www.gnu.org/licenses/gpl-3.0.html
+Text Domain: suede-silhouette
+Tags: block-patterns, custom-colors, editor-style, featured-images, full-site-editing, one-column, portfolio, wide-blocks
+*/
+
+/* Selection
+---------------------------------------- */
+
+::selection {
+	background-color: var(--wp--preset--color--accent);
+	color: var(--wp--preset--color--base);
+}
+
+/* Excerpts
+---------------------------------------- */
+
+.wp-block-post-excerpt__more-text {
+	margin-top: var(--wp--preset--spacing--20);
+}
+
+/* Page opening
+---------------------------------------- */
+
+/* Solid background when there is no featured image */
+
+.silhouette-opening {
+	background-color: var(--wp--preset--color--contrast);
+}

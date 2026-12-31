@@ -1,0 +1,17 @@
+{
+	"$schema": "https://schemas.wp.org/wp/7.2/theme.json",
+	"version": 3,
+	"title": "Zinc",
+	"settings": {
+		"color": {
+			"palette": [
+				{ "color": "#ffffff", "name": "Base", "slug": "base" },
+				{ "color": "#f4f4f5", "name": "Surface", "slug": "surface" },
+				{ "color": "#9f9fa9", "name": "Subtle", "slug": "subtle" },
+				{ "color": "#71717b", "name": "Muted", "slug": "muted" },
+				{ "color": "#18181b", "name": "Contrast", "slug": "contrast" },
+				{ "color": "#3f3f46", "name": "Accent", "slug": "accent" }
+			]
+		}
+	}
+}

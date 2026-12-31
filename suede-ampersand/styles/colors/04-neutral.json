@@ -1,0 +1,17 @@
+{
+	"$schema": "https://schemas.wp.org/wp/7.2/theme.json",
+	"version": 3,
+	"title": "Neutral",
+	"settings": {
+		"color": {
+			"palette": [
+				{ "color": "#ffffff", "name": "Base", "slug": "base" },
+				{ "color": "#f5f5f5", "name": "Surface", "slug": "surface" },
+				{ "color": "#a1a1a1", "name": "Subtle", "slug": "subtle" },
+				{ "color": "#737373", "name": "Muted", "slug": "muted" },
+				{ "color": "#171717", "name": "Contrast", "slug": "contrast" },
+				{ "color": "#404040", "name": "Accent", "slug": "accent" }
+			]
+		}
+	}
+}

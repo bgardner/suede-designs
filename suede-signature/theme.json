@@ -1,0 +1,118 @@
+{
+	"$schema": "https://schemas.wp.org/wp/7.2/theme.json",
+	"version": 3,
+	"customTemplates": [
+		{ "name": "blank", "postTypes": [ "page", "post" ], "title": "Blank" },
+		{ "name": "no-title", "postTypes": [ "page", "post" ], "title": "No Title" },
+		{ "name": "page-contact", "postTypes": [ "page" ], "title": "Contact" }
+	],
+	"settings": {
+		"color": {
+			"palette": [
+				{ "color": "#ffffff", "name": "Base", "slug": "base" },
+				{ "color": "#eeeeee", "name": "Surface", "slug": "surface" },
+				{ "color": "#999999", "name": "Subtle", "slug": "subtle" },
+				{ "color": "#666666", "name": "Muted", "slug": "muted" },
+				{ "color": "#272727", "name": "Shade", "slug": "shade" },
+				{ "color": "#000000", "name": "Contrast", "slug": "contrast" },
+				{ "color": "#aa6600", "name": "Accent", "slug": "accent" }
+			]
+		},
+		"layout": { "contentSize": "640px", "wideSize": "1360px" },
+		"typography": {
+			"fontFamilies": [
+				{
+					"fontFace": [
+						{
+							"fontDisplay": "block",
+							"fontFamily": "Google Sans",
+							"fontStyle": "normal",
+							"fontWeight": "100 900",
+							"src": [
+								"file:./assets/fonts/google-sans/google-sans-flex.woff2"
+							]
+						}
+					],
+					"fontFamily": "\"Google Sans\", sans-serif",
+					"name": "Google Sans",
+					"slug": "google-sans"
+				},
+				{
+					"fontFace": [
+						{
+							"fontDisplay": "block",
+							"fontFamily": "Google Sans Code",
+							"fontStyle": "normal",
+							"fontWeight": "300 800",
+							"src": [
+								"file:./assets/fonts/google-sans/google-sans-code.woff2"
+							]
+						}
+					],
+					"fontFamily": "\"Google Sans Code\", monospace",
+					"name": "Google Sans Code",
+					"slug": "google-sans-code"
+				},
+				{
+					"fontFace": [
+						{
+							"fontDisplay": "block",
+							"fontFamily": "Bodoni Moda",
+							"fontStyle": "normal",
+							"fontWeight": "400 900",
+							"src": [
+								"file:./assets/fonts/bodoni-moda/bodoni-moda-normal.woff2"
+							]
+						},
+						{
+							"fontDisplay": "block",
+							"fontFamily": "Bodoni Moda",
+							"fontStyle": "italic",
+							"fontWeight": "400 900",
+							"src": [
+								"file:./assets/fonts/bodoni-moda/bodoni-moda-italic.woff2"
+							]
+						}
+					],
+					"fontFamily": "\"Bodoni Moda\", Didot, \"Bodoni MT\", serif",
+					"name": "Bodoni Moda",
+					"slug": "bodoni-moda"
+				}
+			]
+		}
+	},
+	"styles": {
+		"blocks": {
+			"core/navigation-link": {
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--xxx-small)",
+					"fontWeight": "500",
+					"letterSpacing": "0.05em",
+					"textTransform": "uppercase"
+				}
+			},
+			"core/navigation-submenu": {
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--xxx-small)",
+					"fontWeight": "500",
+					"letterSpacing": "0.05em",
+					"textTransform": "uppercase"
+				}
+			}
+		},
+		"elements": {
+			"button": {
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--xxx-small)",
+					"letterSpacing": "0.05em",
+					"textTransform": "uppercase"
+				}
+			},
+			"heading": {
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--bodoni-moda)"
+				}
+			}
+		}
+	}
+}

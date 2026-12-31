@@ -1,0 +1,41 @@
+/*
+Theme Name: Suede Ampersand
+Theme URI: https://briangardner.com/designs/ampersand/
+Author: Brian Gardner
+Author URI: https://briangardner.com/
+Description: A quiet space designed for slow writing and meaningful expression.
+Template: suede
+Version: 0.5
+Requires at least: 7.2
+Tested up to: 7.2
+Requires PHP: 7.4
+License: GPL-3.0-or-later
+License URI: https://www.gnu.org/licenses/gpl-3.0.html
+Text Domain: suede-ampersand
+Tags: blog, block-patterns, custom-colors, editor-style, full-site-editing, one-column, wide-blocks
+*/
+
+/* Footnotes
+---------------------------------------- */
+
+sup.fn a,
+.wp-block-footnotes li::marker {
+	color: var(--wp--preset--color--accent);
+}
+
+/* Entries
+---------------------------------------- */
+
+.ampersand-entries > li + li {
+	border-top: 1px solid var(--wp--preset--color--surface);
+	padding-top: var(--wp--preset--spacing--40);
+}
+
+/* Previous essay
+---------------------------------------- */
+
+/* Hide on the oldest essay */
+
+.ampersand-previous:not(:has(.post-navigation-link-previous a)) {
+	display: none;
+}

@@ -1,0 +1,65 @@
+/*
+Theme Name: Suede Signature
+Theme URI: https://briangardner.com/designs/signature/
+Author: Brian Gardner
+Author URI: https://briangardner.com/
+Description: A confident, cinematic design for real estate agents and personal brands.
+Template: suede
+Version: 0.5
+Requires at least: 7.2
+Tested up to: 7.2
+Requires PHP: 7.4
+License: GPL-3.0-or-later
+License URI: https://www.gnu.org/licenses/gpl-3.0.html
+Text Domain: suede-signature
+Tags: block-patterns, custom-colors, editor-style, featured-images, full-site-editing, one-column, portfolio, wide-blocks
+*/
+
+/* Selection
+---------------------------------------- */
+
+::selection {
+	background-color: var(--wp--preset--color--accent);
+	color: var(--wp--preset--color--base);
+}
+
+/* Headings
+---------------------------------------- */
+
+/* Keep Bodoni's hairlines from thinning out */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.has-bodoni-moda-font-family {
+	-webkit-font-smoothing: auto;
+}
+
+/* Page opening
+---------------------------------------- */
+
+/* Solid background when there is no featured image */
+
+.signature-opening {
+	background-color: var(--wp--preset--color--contrast);
+}
+
+/* Forms
+---------------------------------------- */
+
+/* Any form placed in the footer panel, whichever plugin it comes from */
+
+.site-footer :is(input, select, textarea) {
+	border-color: var(--wp--preset--color--shade);
+}
+
+.site-footer :is(button, input[type="submit"]):hover {
+	color: var(--wp--preset--color--base);
+}
+
+::placeholder {
+	opacity: 0.6;
+}

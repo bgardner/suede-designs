@@ -1,0 +1,107 @@
+{
+	"$schema": "https://schemas.wp.org/wp/7.2/theme.json",
+	"version": 3,
+	"settings": {
+		"color": {
+			"palette": [
+				{ "color": "#ffffff", "name": "Base", "slug": "base" },
+				{ "color": "#eeeeee", "name": "Surface", "slug": "surface" },
+				{ "color": "#999999", "name": "Subtle", "slug": "subtle" },
+				{ "color": "#666666", "name": "Muted", "slug": "muted" },
+				{ "color": "#272727", "name": "Shade", "slug": "shade" },
+				{ "color": "#000000", "name": "Contrast", "slug": "contrast" },
+				{ "color": "#aa6600", "name": "Accent", "slug": "accent" }
+			]
+		},
+		"typography": {
+			"fontFamilies": [
+				{
+					"fontFace": [
+						{
+							"fontDisplay": "block",
+							"fontFamily": "Google Sans",
+							"fontStyle": "normal",
+							"fontWeight": "100 900",
+							"src": [
+								"file:./assets/fonts/google-sans/google-sans-flex.woff2"
+							]
+						}
+					],
+					"fontFamily": "\"Google Sans\", sans-serif",
+					"name": "Google Sans",
+					"slug": "google-sans"
+				},
+				{
+					"fontFace": [
+						{
+							"fontDisplay": "block",
+							"fontFamily": "Google Sans Code",
+							"fontStyle": "normal",
+							"fontWeight": "300 800",
+							"src": [
+								"file:./assets/fonts/google-sans/google-sans-code.woff2"
+							]
+						}
+					],
+					"fontFamily": "\"Google Sans Code\", monospace",
+					"name": "Google Sans Code",
+					"slug": "google-sans-code"
+				},
+				{
+					"fontFace": [
+						{
+							"fontDisplay": "block",
+							"fontFamily": "Cormorant Garamond",
+							"fontStyle": "normal",
+							"fontWeight": "300 700",
+							"src": [
+								"file:./assets/fonts/cormorant-garamond/cormorant-garamond-normal.woff2"
+							]
+						},
+						{
+							"fontDisplay": "block",
+							"fontFamily": "Cormorant Garamond",
+							"fontStyle": "italic",
+							"fontWeight": "300 700",
+							"src": [
+								"file:./assets/fonts/cormorant-garamond/cormorant-garamond-italic.woff2"
+							]
+						}
+					],
+					"fontFamily": "\"Cormorant Garamond\", Garamond, \"Times New Roman\", serif",
+					"name": "Cormorant Garamond",
+					"slug": "cormorant-garamond"
+				}
+			]
+		}
+	},
+	"styles": {
+		"blocks": {
+			"core/heading": {
+				"variations": {
+					"eyebrow": {
+						"typography": {
+							"fontFamily": "var(--wp--preset--font-family--google-sans)"
+						}
+					}
+				}
+			},
+			"core/site-title": {
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--cormorant-garamond)",
+					"fontSize": "var(--wp--preset--font-size--medium)",
+					"letterSpacing": "0.1em",
+					"textTransform": "uppercase"
+				}
+			}
+		},
+		"elements": {
+			"heading": {
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--cormorant-garamond)",
+					"fontWeight": "400"
+				}
+			}
+		}
+	}
+}
