@@ -13,9 +13,9 @@ The pages behind [bg.design/signature](https://bg.design/signature/). Three come
 - Featured images are in `assets/images/`.
 - On the homepage, link the three community cards and the three names in the opening to their pages.
 - The menu comes with the theme, so there's none to create. In the header, link the three items under Communities to their pages too.
-- Every main button goes to the contact page, including the ones in the header and the small-screen menu.
+- Every main button goes to the contact page, including the one in the header.
 - Skip the Insights page. Its link on the demo is a placeholder.
 - **Site title:** Signature
 - **Tagline:** Design by Brian Gardner
 - The demo's forms come from a plugin. The theme marks their place with a placeholder.
-- The demo's contact page and small-screen menu differ slightly from the theme's. Use the theme's.
+- The demo's contact page is a shorter version of the theme's pattern. Use the pattern.

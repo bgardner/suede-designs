@@ -17,5 +17,3 @@ The pages and posts behind [bg.design/silhouette](https://bg.design/silhouette/)
 - **Tagline:** `— Interior Design`, including the dash
 - **Menu:** `menu.html`. Every item is a `#` placeholder, as in the demo.
 - The demo's contact form comes from a plugin. A placeholder marks its place.
-- The demo's large footer name reads Isla Monroe. The theme uses your site title there.
-- The demo's small-screen spacing and post headings differ slightly from the theme's. Use the theme's.
