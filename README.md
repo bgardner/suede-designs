@@ -2,7 +2,7 @@
 
 Designs built on [Suede](https://github.com/bgardner/suede), a refined WordPress block theme. Each one is a small child theme you can install as it is, or have an AI coding agent build for you, demo and all.
 
-Suede is maintained. These designs are not. They have no versions, updates, or compatibility promises. They inherit from Suede, so their details may shift as Suede improves. Once you download one, it's yours.
+Suede is maintained. These designs are not. They don't get new releases, updates, or compatibility promises. They inherit from Suede, so their details may shift as Suede improves. Once you download one, it's yours.
 
 ## Use a design
 
