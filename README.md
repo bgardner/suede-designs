@@ -19,4 +19,4 @@ Suede is maintained. These designs are not. They don't get new releases, updates
 
 ## License
 
-GPL-3.0-or-later. Font and image credits are in each design's `SETUP.md`.
+GPL-3.0-or-later. Font and image credits are in each design's `readme.txt`.

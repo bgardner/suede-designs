@@ -11,15 +11,6 @@ License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
 A confident, cinematic design for real estate agents and personal brands.
 
-== Setup ==
-
-1. Install and activate Suede, then Suede Signature.
-2. Create a page, choose the No Title template, and insert the Home page pattern. Set it as your homepage under Settings > Reading.
-3. Create a page for posts and set it under Settings > Reading. Insights appears in the menu once it exists.
-4. Create a Contact page with the slug "contact" and insert the Contact page pattern. It uses the Contact template automatically.
-5. Create your community pages with the Community page pattern and a featured image, then link the cards on the home page to them.
-6. Replace the "Form goes here" block in the footer and on the Contact page with a form from the plugin of your choice. The theme does not require one.
-
 == Copyright ==
 
 Suede Signature WordPress theme, (C) 2026 Brian Gardner.
