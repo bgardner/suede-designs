@@ -1,6 +1,6 @@
 # Ampersand demo
 
-The pages and essays behind [bg.design/ampersand](https://bg.design/ampersand/). You only need these files to recreate the demo. Everything else comes with the theme.
+The pages and essays behind [bg.design/ampersand](https://bg.design/ampersand/). Everything else comes with the theme.
 
 | Essay | Slug | Category | Date |
 |---|---|---|---|
@@ -15,8 +15,10 @@ The pages and essays behind [bg.design/ampersand](https://bg.design/ampersand/).
 | Archive | `archive` |
 
 - Each file is named for its slug and holds that page's blocks.
-- Publish the essays in this order, newest first. A future date would schedule the essay, so shift the dates back if needed.
-- Each essay uses one image from this folder. Upload it and update the image block.
-- `essays.json` holds each essay's excerpt and footnotes. Save the footnotes as JSON in the essay's `footnotes` custom field.
-- **Site title:** Ampersand.
-- **Menu:** Journal (the homepage), Archive, About.
+- Set the dates above. WordPress schedules anything dated in the future, so if a date hasn't passed, move all four back by the same number of months.
+- Each essay uses one image from this folder. Upload it, then update the image block's address and attachment ID.
+- `essays.json` holds each essay's excerpt and footnotes, listed by slug. Save that essay's `footnotes` list as JSON in its `footnotes` custom field.
+- **Site title:** Ampersand
+- **Tagline:** Design by Brian Gardner
+- **Menu:** Journal (the homepage), Archive, About
+- The palette switcher on the demo isn't part of the theme.

@@ -6,17 +6,17 @@ This is a Suede design: a WordPress child theme that supplies only what differs 
 
 1. Work locally or on staging. Get the user's approval before changing a live site or replacing existing content.
 2. Install Suede from WordPress.org, then install and activate this theme as it is. Don't rename or redesign anything.
-3. Follow the numbered steps in `SETUP.md`, then add what `demo/README.md` lists. Use WP-CLI or the REST API where available. Set permalinks to Post name. Remove the sample post and page only on a new site.
-4. Insert patterns as editable blocks, not as `wp:pattern` references. For a Home page pattern, replace `suede-example` with this theme's slug to get the content to save:
+3. Follow the remaining steps in `SETUP.md`, then add what `demo/README.md` lists. It also links to the live demo. Use WP-CLI or the REST API where available. Set permalinks to Post name. Remove the sample content only on a new site.
+4. Insert patterns as editable blocks, not as `wp:pattern` references. If the design has a Home page pattern, replace `suede-example` with this theme's slug to get the content to save:
 
    ```php
    serialize_blocks( resolve_pattern_blocks( parse_blocks( '<!-- wp:pattern {"slug":"suede-example/home"} /-->' ) ) )
    ```
 
-   The No Title template's slug is `no-title`. Pass content through `wp_slash()` when saving with `wp_insert_post()`.
+   The No Title template's slug is `no-title`. Pass content and custom fields through `wp_slash()` when saving them in PHP.
 
-5. If the demo has a menu, create it as a `wp_navigation` post. The header uses the newest one. Leave existing menus in place.
-6. Compare the result with the demo at 390, 768, and 1440 pixels wide. Use reduced motion and scroll the full page before taking screenshots, because sections fade in and images load late. Open the pages in the editor and confirm no block shows an error.
+5. If `demo/README.md` lists a menu, create it as a `wp_navigation` post. The header uses the newest one. To change a header, menu, or footer that comes with the theme, save it as a template part in the site, not in the theme's files.
+6. Compare the result with the live demo at 390, 768, and 1440 pixels wide. Use reduced motion and scroll the full page before taking screenshots, because sections fade in and images load late. Open the pages in the editor and confirm no block shows an error.
 7. Tell the user where to see it, what differs from the demo, and what you didn't test.
 
 Don't add plugins without asking.
