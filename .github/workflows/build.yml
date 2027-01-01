@@ -1,0 +1,20 @@
+name: Build ZIPs
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./build.sh
+      - run: |
+          gh release view designs || gh release create designs --title "Downloads" --notes "Current ZIP of every design."
+          gh release upload designs dist/*.zip --clobber

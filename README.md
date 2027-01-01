@@ -8,6 +8,10 @@ Suede is maintained. These designs are not. They don't get new releases, updates
 
 **Install it.** Download the ZIP, upload it in WordPress, and follow its `SETUP.md`.
 
+- [Ampersand](https://github.com/bgardner/suede-designs/releases/download/designs/suede-ampersand.zip)
+- [Signature](https://github.com/bgardner/suede-designs/releases/download/designs/suede-signature.zip)
+- [Silhouette](https://github.com/bgardner/suede-designs/releases/download/designs/suede-silhouette.zip)
+
 **Build with AI.** Give your agent this prompt to recreate the demo as an editable WordPress site:
 
 > Build the Silhouette demo as a WordPress site I can edit.
