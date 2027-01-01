@@ -52,7 +52,7 @@ h6,
 
 /* Any form placed in the footer panel, whichever plugin it comes from */
 
-.site-footer :is(input, select, textarea) {
+.site-footer :is(input, select, textarea):where(:not([type="submit"])) {
 	border-color: var(--wp--preset--color--shade);
 }
 
